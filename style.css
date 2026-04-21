@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #111111, #050505 70%);
+}
+
+.counter-container {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+  padding: 40px 25px 35px;
+  border: 2px solid #ffd700;
+  border-radius: 24px;
+  background: rgba(255, 215, 0, 0.04);
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.18);
+}
+
+h1 {
+  color: #ffd700;
+  font-size: 2.3rem;
+  margin-bottom: 25px;
+}
+
+.counter-display {
+  font-size: 6.5rem;
+  font-weight: 700;
+  color: #ffd700;
+  margin-bottom: 30px;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.65);
+}
+
+.win-message {
+  display: none;
+  margin-bottom: 20px;
+  color: #00ff8c;
+  font-size: 1.5rem;
+  font-weight: bold;
+  animation: pop 0.5s ease;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.pressBtn,
+.downBtn,
+.resetBtn {
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: bold;
+}
+
+.pressBtn:hover,
+.downBtn:hover,
+.resetBtn:hover {
+  transform: scale(1.07);
+}
+
+.pressBtn:active,
+.downBtn:active,
+.resetBtn:active {
+  transform: scale(0.95);
+}
+
+.pressBtn {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: transparent;
+  border: 4px solid #ffd700;
+  color: #ffd700;
+  font-size: 78px;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.15);
+}
+
+.downBtn {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid #ffd700;
+  color: #ffd700;
+  font-size: 48px;
+}
+
+.resetBtn {
+  padding: 16px 26px;
+  border-radius: 14px;
+  background: #ffd700;
+  color: #000;
+  font-size: 1.6rem;
+}
+
+.instructions {
+  color: #ffffff;
+  font-size: 1.05rem;
+  margin-top: 10px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@keyframes pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .counter-container {
+    padding: 30px 18px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .counter-display {
+    font-size: 5rem;
+  }
+
+  .pressBtn {
+    width: 105px;
+    height: 105px;
+    font-size: 60px;
+  }
+
+  .downBtn {
+    width: 70px;
+    height: 70px;
+    font-size: 38px;
+  }
+
+  .resetBtn {
+    padding: 13px 20px;
+    font-size: 1.2rem;
+  }
+
+  .win-message {
+    font-size: 1.2rem;
+  }
+}
